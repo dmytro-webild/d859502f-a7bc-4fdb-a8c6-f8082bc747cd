@@ -11,8 +11,6 @@ import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
 import FooterMedia from "@/components/sections/footer/FooterMedia";
 import { Image, Sparkles, Zap, Flame } from "lucide-react";
 
-const Ramen = () => null;
-
 export default function LandingPage() {
   return (
     <ThemeProvider
@@ -82,7 +80,7 @@ export default function LandingPage() {
       <div id="about" data-section="about">
         <TestimonialAboutCard
           tag="Our Story"
-          tagIcon={Ramen}
+          tagIcon={Sparkles}
           title="Street Feast – Where Anime Meets Asian Cuisine"
           description="An anime-themed café serving authentic Japanese and Korean street food including ramen, dumplings, Korean corn dogs, and rice bowls. Experience cozy vibes with board games, perfect for hanging out with friends or enjoying a date."
           subdescription="Located in Jalandhar Cantt, Punjab"
@@ -131,8 +129,8 @@ export default function LandingPage() {
             }
           ]}
           containerClassName="py-20"
-          textBoxTitleClassName="text-4xl md:text-5xl font-extrabold text-foreground mb-4"
-          textBoxDescriptionClassName="text-foreground/70 text-lg mb-12"
+          titleClassName="text-4xl md:text-5xl font-extrabold text-foreground mb-4"
+          descriptionClassName="text-foreground/70 text-lg mb-12"
         />
       </div>
 
@@ -173,8 +171,8 @@ export default function LandingPage() {
           textboxLayout="default"
           useInvertedBackground={false}
           containerClassName="py-20"
-          textBoxTitleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
-          textBoxDescriptionClassName="text-foreground/70 text-lg"
+          titleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
+          descriptionClassName="text-foreground/70 text-lg"
         />
       </div>
 
@@ -203,8 +201,8 @@ export default function LandingPage() {
           textboxLayout="default"
           useInvertedBackground={false}
           containerClassName="py-20"
-          textBoxTitleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
-          textBoxDescriptionClassName="text-foreground/70 text-lg"
+          titleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
+          descriptionClassName="text-foreground/70 text-lg"
         />
       </div>
 
