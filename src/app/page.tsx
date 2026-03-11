@@ -9,10 +9,9 @@ import FeatureCardTwentySeven from "@/components/sections/feature/FeatureCardTwe
 import TestimonialCardTwelve from "@/components/sections/testimonial/TestimonialCardTwelve";
 import ContactSplitForm from "@/components/sections/contact/ContactSplitForm";
 import FooterMedia from "@/components/sections/footer/FooterMedia";
-import { Image, Sparkles, Zap } from "lucide-react";
+import { Image, Sparkles, Zap, Flame } from "lucide-react";
 
 const Ramen = () => null;
-const Fire = () => null;
 
 export default function LandingPage() {
   return (
@@ -104,7 +103,7 @@ export default function LandingPage() {
           title="Popular Menu Items"
           description="Handcrafted Asian street food favorites made fresh to order"
           tag="Best Sellers"
-          tagIcon={Fire}
+          tagIcon={Flame}
           products={[
             {
               id: "1",              name: "Pan Fried Dumplings",              price: "₹150",              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-japanese-dumplings-assortment_23-2148809860.jpg",              imageAlt: "Crispy pan-fried dumplings with sauce"
