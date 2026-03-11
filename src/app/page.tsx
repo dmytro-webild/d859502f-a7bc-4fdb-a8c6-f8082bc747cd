@@ -240,7 +240,7 @@ export default function LandingPage() {
       <div id="contact" data-section="contact">
         <ContactSplitForm
           title="Visit Us Today"
-          description="Stop by Street Feast in Jalandhar Cantt for an unforgettable anime-inspired dining experience. Open 10 AM - 11 PM daily."
+          description="Located in Jalandhar Cantt | Open 10 AM – 11 PM Daily\n\nStop by Street Feast for an unforgettable anime-inspired dining experience. Experience Tokyo street vibes in the heart of Punjab."
           inputs={[
             {
               name: "name",              type: "text",              placeholder: "Your Name",              required: true
@@ -258,7 +258,7 @@ export default function LandingPage() {
           imageAlt="Location map"
           mediaAnimation="slide-up"
           mediaPosition="right"
-          buttonText="Reserve Table"
+          buttonText="Chat to Reserve"
           containerClassName="py-20"
           titleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
           descriptionClassName="text-foreground/70 text-lg"
