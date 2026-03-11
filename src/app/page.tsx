@@ -85,7 +85,7 @@ export default function LandingPage() {
           description="An anime-themed café serving authentic Japanese and Korean street food including ramen, dumplings, Korean corn dogs, and rice bowls. Experience cozy vibes with board games, perfect for hanging out with friends or enjoying a date."
           subdescription="Located in Jalandhar Cantt, Punjab"
           icon={Sparkles}
-          imageSrc="http://img.b2bpic.net/free-photo/digital-art-style-light-lamp-design_23-2151153849.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/digital-art-style-light-lamp-design_23-2151153849.jpg?_wi=1"
           imageAlt="Street Feast anime-themed café interior"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -145,25 +145,25 @@ export default function LandingPage() {
               id: "1",              title: "Anime-Themed Café",              descriptions: [
                 "Immerse yourself in vibrant anime art and Japanese street aesthetics",                "Neon signs and manga memorabilia throughout the space",                "Instagram-worthy backdrop for every visit"
               ],
-              imageSrc: "http://img.b2bpic.net/free-photo/digital-art-style-light-lamp-design_23-2151153849.jpg",              imageAlt: "Anime café atmosphere"
+              imageSrc: "http://img.b2bpic.net/free-photo/digital-art-style-light-lamp-design_23-2151153849.jpg?_wi=2",              imageAlt: "Anime café atmosphere"
             },
             {
               id: "2",              title: "Board Games & Entertainment",              descriptions: [
                 "Play Jenga, chess, cards, and more while you wait",                "Perfect hangout spot for friends",                "Entertainment for every age"
               ],
-              imageSrc: "http://img.b2bpic.net/free-photo/traditional-delicious-gulas-dish-arrangement_23-2149072568.jpg",              imageAlt: "Board games and entertainment"
+              imageSrc: "http://img.b2bpic.net/free-photo/traditional-delicious-gulas-dish-arrangement_23-2149072568.jpg?_wi=1",              imageAlt: "Board games and entertainment"
             },
             {
               id: "3",              title: "Authentic Asian Flavors",              descriptions: [
                 "Handcrafted recipes inspired by Japanese and Korean traditions",                "Fresh ingredients prepared daily",                "Street food that tastes like Tokyo"
               ],
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-chinese-hot-pot_23-2149529797.jpg",              imageAlt: "Authentic ramen preparation"
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-chinese-hot-pot_23-2149529797.jpg?_wi=1",              imageAlt: "Authentic ramen preparation"
             },
             {
               id: "4",              title: "Perfect for Friends & Dates",              descriptions: [
                 "Cozy atmosphere for social gatherings",                "Group-friendly portions and sharing options",                "Romantic corner seating available"
               ],
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dough-bowl-with-sauce-spices-gray-wooden-surface-horizontal-space-text_176474-6257.jpg",              imageAlt: "Shareable menu items"
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dough-bowl-with-sauce-spices-gray-wooden-surface-horizontal-space-text_176474-6257.jpg?_wi=1",              imageAlt: "Shareable menu items"
             }
           ]}
           gridVariant="four-items-2x2-equal-grid"
@@ -184,16 +184,16 @@ export default function LandingPage() {
           tagIcon={Image}
           products={[
             {
-              id: "g1",              name: "Ramen Perfection",              price: "Signature Dish",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-chinese-hot-pot_23-2149529797.jpg",              imageAlt: "Steaming bowl of ramen"
+              id: "g1",              name: "Ramen Perfection",              price: "Signature Dish",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-chinese-hot-pot_23-2149529797.jpg?_wi=2",              imageAlt: "Steaming bowl of ramen"
             },
             {
-              id: "g2",              name: "Dumpling Baskets",              price: "Dim Sum Special",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dough-bowl-with-sauce-spices-gray-wooden-surface-horizontal-space-text_176474-6257.jpg",              imageAlt: "Steamed dumplings in basket"
+              id: "g2",              name: "Dumpling Baskets",              price: "Dim Sum Special",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-dough-bowl-with-sauce-spices-gray-wooden-surface-horizontal-space-text_176474-6257.jpg?_wi=2",              imageAlt: "Steamed dumplings in basket"
             },
             {
               id: "g3",              name: "Korean Hot Dogs",              price: "Street Favorite",              imageSrc: "http://img.b2bpic.net/free-photo/different-type-taiwan-s-traditional-food-gua-bao-red-background_23-2148123758.jpg",              imageAlt: "Crispy Korean corn dog"
             },
             {
-              id: "g4",              name: "Food Artistry",              price: "Chef's Presentation",              imageSrc: "http://img.b2bpic.net/free-photo/traditional-delicious-gulas-dish-arrangement_23-2149072568.jpg",              imageAlt: "Beautifully plated Asian cuisine"
+              id: "g4",              name: "Food Artistry",              price: "Chef's Presentation",              imageSrc: "http://img.b2bpic.net/free-photo/traditional-delicious-gulas-dish-arrangement_23-2149072568.jpg?_wi=2",              imageAlt: "Beautifully plated Asian cuisine"
             }
           ]}
           gridVariant="two-columns-alternating-heights"
@@ -267,7 +267,7 @@ export default function LandingPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/digital-art-style-light-lamp-design_23-2151153849.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/digital-art-style-light-lamp-design_23-2151153849.jpg?_wi=3"
           imageAlt="Street Feast anime café"
           logoText="Street Feast"
           copyrightText="© 2025 Street Feast | Taste the Anime Flavor"
