@@ -91,7 +91,7 @@ export default function LandingPage() {
           useInvertedBackground={false}
           className="py-20"
           containerClassName="grid grid-cols-1 md:grid-cols-2 gap-12 items-center"
-          cardTitleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
+          titleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
           descriptionClassName="text-foreground/70 text-lg leading-relaxed mt-4"
         />
       </div>
@@ -129,8 +129,8 @@ export default function LandingPage() {
             }
           ]}
           containerClassName="py-20"
-          titleClassName="text-4xl md:text-5xl font-extrabold text-foreground mb-4"
-          descriptionClassName="text-foreground/70 text-lg mb-12"
+          textBoxTitleClassName="text-4xl md:text-5xl font-extrabold text-foreground mb-4"
+          textBoxDescriptionClassName="text-foreground/70 text-lg mb-12"
         />
       </div>
 
@@ -171,8 +171,8 @@ export default function LandingPage() {
           textboxLayout="default"
           useInvertedBackground={false}
           containerClassName="py-20"
-          titleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
-          descriptionClassName="text-foreground/70 text-lg"
+          textBoxTitleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
+          textBoxDescriptionClassName="text-foreground/70 text-lg"
         />
       </div>
 
@@ -201,8 +201,8 @@ export default function LandingPage() {
           textboxLayout="default"
           useInvertedBackground={false}
           containerClassName="py-20"
-          titleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
-          descriptionClassName="text-foreground/70 text-lg"
+          textBoxTitleClassName="text-4xl md:text-5xl font-extrabold text-foreground"
+          textBoxDescriptionClassName="text-foreground/70 text-lg"
         />
       </div>
 
